@@ -1,0 +1,125 @@
+/* Estilos para o sistema de administração */
+
+/* Botões de admin */
+.admin-btn {
+    padding: 8px 15px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.admin-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.admin-btn i {
+    font-size: 0.9rem;
+}
+
+/* Controles de admin */
+.admin-controls {
+    padding: 15px;
+    background: rgba(92, 43, 122, 0.05);
+    border-radius: 8px;
+    border: 2px dashed var(--primary-color);
+}
+
+/* Indicador de admin no header */
+#admin-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    background: rgba(92, 43, 122, 0.1);
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+#admin-indicator i {
+    color: var(--primary-color);
+}
+
+/* Modal de login */
+#login-modal .modal-content {
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Formulários */
+input[type="text"],
+input[type="password"],
+textarea {
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 3px rgba(92, 43, 122, 0.1);
+}
+
+/* Título clicável (feedback visual sutil) */
+.title-intranet h2 {
+    cursor: pointer;
+    user-select: none;
+    transition: opacity 0.2s ease;
+}
+
+.title-intranet h2:active {
+    opacity: 0.7;
+}
+
+/* Responsividade para botões de admin */
+@media (max-width: 768px) {
+    .admin-controls {
+        flex-direction: column;
+    }
+    
+    .admin-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    #admin-indicator {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+}
+
+/* Loading spinner (opcional para uploads) */
+.loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

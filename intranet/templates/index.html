@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intranet Corporativa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/docs.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin-styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='images/LogoHorizontalRoxa-LacerdaDinizMachado 1.png') }}">
+        </div>
+        <div class="title-intranet">
+            <h2>Intranet Corporativa</h2>
+        </div>
+        <div class="user-profile">
+            <span id="data-dia"></span>
+        </div>
+    </header>
+    <nav class="menubar">
+        <div class="dropdown">
+            <button class="dropbtn">
+                Abertura de chamados <i class="fa-solid fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <div class="sub-dropdown">
+                    <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/10" target="_blank"
+                        class="sub-dropbtn">
+                        Facilities
+                    </a>
+                </div>
+
+                <div class="sub-dropdown">
+                    <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/4" target="_blank"
+                        class="sub-dropbtn">
+                        TI
+                        <i class="fa-solid fa-chevron-right"
+                            style="float: right; font-size: 0.8em; margin-top: 3px;"></i>
+                    </a>
+                    <div class="sub-dropdown-content">
+                        <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/4/group/21/create/32">Relatar
+                            um problema</a>
+                        <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/4/group/21/create/29"
+                            target="_blank">Redirecionamento de e-mails</a>
+                        <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/4/group/21/create/29">Acesso
+                            a pasta / sistema</a>
+                        <a href="https://lacerdadiniz.atlassian.net/servicedesk/customer/portal/4/group/21/create/27">Pedir
+                            auxílio</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                Factorial <i class="fa-solid fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="https://app.factorialhr.com/dashboard" target="_blank">Início</a>
+                <a href="https://app.factorialhr.com/my-documents/1976197" target="_blank">Folha de pagamento</a>
+                <a href="https://app.factorialhr.com/my-documents/list" target="_blank">Meus documentos</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="https://mapalinks.lacerdadiniz.com.br/" target="_blank">Tribunais</a>
+            <!-- <div class="dropdown-content">
+                <a href="https://sso.cloud.pje.jus.br/auth/realms/pje/protocol/openid-connect/auth?response_type=code&client_id=pje-tjmg-1g&redirect_uri=https%3A%2F%2Fpje.tjmg.jus.br%2Fpje%2Flogin.seam&state=68749ac1-27e5-4696-b8f7-c185e7947c4a&login=true&scope=openid" target="_blank">Pje MG</a>
+                <a href="https://www.tjmg.jus.br/portal-tjmg/processos/eproc/eproc.htm" target="_blank">EPROC MG</a>
+                <a href="https://portal.trt3.jus.br/internet" target="_blank">TRT</a>
+                <a href="https://www.jusbrasil.com.br/" target="_blank">Jusbrasil</a>
+                <a href="#" id="btn-visuAll">Ver mais...</a>
+            </div>
+        </div> -->
+
+    </nav>
+    <main>
+
+        <h2 class="section-title">Acesso Rápido</h2>
+        <div class="links-grid">
+            <a href="https://lds.twtinfo.com.br/admin/login#/" target="_blank" class="link-card">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>Advwin +</span>
+            </a>
+
+            <div id="btn-viagens" class="link-card">
+                <i class="fa-solid fa-plane-up"></i>
+                <span>Calendário de viagens</span>
+            </div>
+
+            <a href="https://engage.cloud.microsoft/main/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiIxNzk3MDQwMTI4MDAifQ/all"
+                target="_blank" class="link-card" id="btn-engage">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Comunicados</span>
+            </a>
+
+            <a href="https://www.ilovepdf.com/pt" target="_blank" class="link-card">
+                <i class="fa-solid fa-file-pdf"></i>
+                <span>ILovePDF</span>
+            </a>
+
+            <a href="https://lacerdadinizsena.sharepoint.com/sites/Departamental/Documentos%20Compartilhados/Forms/AllItems.aspx?viewid=99040ee2%2D1965%2D47c2%2Dbd32%2D1afd05babc71&fromShare=true&ga=1&ovuser=f44f8c4e%2Dcd81%2D4551%2D8f22%2D1f1f1d488b81%2Ckaique%2Ebatista%40lacerdadiniz%2Ecom%2Ebr&OR=Teams%2DHL&CT=1756497855747&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTA3MzExNzQxMyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D"
+                target="_blank" class="link-card">
+                <i class="fa-solid fa-folder"></i>
+                <span>Sharepoint</span>
+            </a>
+
+            <div id="btn-docs" class="link-card">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Modelos docs internos</span>
+            </div>
+        </div>
+        <h2 class="section-title">Visualização de salas</h2>
+        <div class="links-grid">
+            <div class="link-card" id="btn-salas">
+                <i class="fa-solid fa-video"></i>
+                <span>Salas de reunião</span>
+            </div>
+            <div class="link-card" id="btn-cabines">
+                <i class="fa-solid fa-headset"></i>
+                <span>Cabines</span>
+            </div>
+        </div>
+
+    </main>
+
+    <section class="mkt">
+        <div class="mkt-body">
+            <!-- Conteúdo carregado dinamicamente via marketing-admin.js -->
+        </div>
+    </section>
+
+    <div id="modal-generico" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-titulo">Título Padrão</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DOCUMENTOS -->
+
+    <div id="modal-docs" class="modal-overlay">
+        <div class="modal-content modal-docs-size">
+            <div class="modal-header-docs">
+                <h3>Central de Documentos</h3>
+                <span id="close-modal-docs" class="close-modal">&times;</span>
+            </div>
+
+            <div class="modal-body-docs" id="docs-container">
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PREVIEW -->
+    <div id="modal-preview" class="modal-overlay" style="z-index: 2000;">
+        <div class="modal-content modal-preview-size">
+            <div class="modal-header-docs">
+                <h3 id="preview-title">Visualização</h3>
+                <span id="close-modal-preview" class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body-preview" id="preview-container" style="height: 70vh; display: flex; justify-content: center; align-items: center; background: #f8f9fa;">
+            </div>
+        </div>
+    </div>
+
+    <!-- <footer>
+        <div class="footer-content">
+            <img src="images/gas.png">
+            <div class="footer-text">
+                <h2>Teste lacerda</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </div>
+        <div class="footer-content">
+            <img src="images/img1.png">
+            <div class="footer-text">
+                <h2>Lorem ipsum</h2>
+                <p>Lorem Ipsum é um texto padrão em latim sem sentido, usado por designers e editores para preencher espaços em layouts (sites, revistas, etc.) antes que o conteúdo final esteja pronto, permitindo focar na estética visual (tipografia, formatação) sem distrair com o significado do texto. 
+                    Ele funciona como um "texto de preenchimento" (dummy text), com distribuição de letras similar à de um texto real, e tem sido usado desde o século XVI, popularizado em softwares de design</p>
+            </div>
+        </div>
+        <div class="footer-content">
+            <img src="images/gas.png">
+        </div>
+    </footer>
+    <div class="footer-fim">
+    </div> -->
+    <script src="{{ url_for('static', filename='js/calendario.js') }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="{{ url_for('static', filename='js/docs.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/marketing-admin.js') }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
